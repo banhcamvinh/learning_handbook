@@ -11,6 +11,16 @@
   *  Security
   *  ** Need unified place that can manage all for fast scale
   <img width="789" height="397" alt="image" src="https://github.com/user-attachments/assets/228779f3-c486-45c7-9295-2b5b114e126c" />
+* In the design process of a typical agent AI system:
+<img width="808" height="412" alt="image" src="https://github.com/user-attachments/assets/622a0fd0-aba0-4e43-bd5c-550219566d82" />
+(1) we start with a business use case
+(2) defining the agent's tasks and objectives
+(3) then designing the tasks for the agent. 
+(4) From there, we need to identify the data and APIs that can provide the necessary information for those tasks.
+(5) Back to data custodians
+(6) Identify MCP tool for our agents.
+(7) a lot of MCP server
+(8) Our Agent
 
 ### General AgentCore Gateway
 <img width="695" height="458" alt="image" src="https://github.com/user-attachments/assets/34ae3afb-0ada-479a-a8e8-91a0311538c9" />
