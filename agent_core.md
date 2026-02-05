@@ -10,5 +10,10 @@
   *  Access Control
   *  Security
   *  ** Need unified place that can manage all for fast scale
+  <img width="789" height="397" alt="image" src="https://github.com/user-attachments/assets/228779f3-c486-45c7-9295-2b5b114e126c" />
+
+### General AgentCore Gateway
+<img width="695" height="458" alt="image" src="https://github.com/user-attachments/assets/34ae3afb-0ada-479a-a8e8-91a0311538c9" />
+
 
 
