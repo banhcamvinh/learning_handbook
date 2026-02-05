@@ -25,6 +25,8 @@
 
 ### General AgentCore Gateway
 <img width="695" height="458" alt="image" src="https://github.com/user-attachments/assets/34ae3afb-0ada-479a-a8e8-91a0311538c9" />
+<img width="905" height="517" alt="image" src="https://github.com/user-attachments/assets/6afeffd9-2a78-4ac8-81e1-319813dac313" />
+
 
 
 
